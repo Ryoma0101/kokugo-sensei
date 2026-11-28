@@ -1,0 +1,9 @@
+# 非公開の型の定義
+references/patterns.md
+# フォント（READMEの手順で取得）
+scripts/*.ttf
+# 出力・問題ファイル
+out/
+*.pdf
+!docs/**/*.pdf
+__pycache__/
